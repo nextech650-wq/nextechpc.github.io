@@ -1,55 +1,273 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="NEXTECH PC : réparation informatique, montage PC, remplacement de composants et conseils hardware.">
-<title>NEXTECH PC — Réparation, montage et hardware</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="NexTech PC : réparation informatique, montage PC, remplacement de composants et conseils hardware gratuits.">
+<title>NexTech PC — Réparation, montage & conseils informatiques</title>
 <style>
-:root{--bg:#080d18;--panel:#101a2b;--panel2:#14223a;--text:#f4f7ff;--muted:#aab7cc;--blue:#3984ff;--cyan:#49d8ff;--line:rgba(160,190,235,.16);--radius:22px;--shadow:0 24px 70px rgba(0,0,0,.28)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
-header{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.22rem;font-weight:900;letter-spacing:-.05em}.brand span{color:var(--cyan)}nav{display:flex;gap:25px;color:#c5d0e2;font-size:.93rem}nav a{transition:color .2s}nav a:hover,nav a.active{color:var(--cyan)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;background:linear-gradient(110deg,var(--blue),#2460db);color:white;font-weight:800;border:1px solid rgba(255,255,255,.12);box-shadow:0 9px 28px rgba(48,117,255,.25);transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(48,117,255,.38)}.btn.alt{background:rgba(255,255,255,.05);box-shadow:none;border:1px solid var(--line)}.menu{display:none;background:none;border:0;color:white;font-size:1.5rem}
-.hero{position:relative;overflow:hidden;padding:100px 0 92px;background:radial-gradient(ellipse at 78% 35%,rgba(38,112,255,.24),transparent 34%),radial-gradient(ellipse at 10% 5%,rgba(45,205,255,.10),transparent 30%),linear-gradient(135deg,#080d18,#0c1729 60%,#09111f)}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(73,216,255,.13);border-radius:50%;right:-170px;top:-190px;box-shadow:0 0 0 45px rgba(73,216,255,.025),0 0 0 95px rgba(73,216,255,.02);pointer-events:none}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:58px;align-items:center}.eyebrow{color:var(--cyan);font-size:.76rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.02;letter-spacing:-.065em;margin:16px 0 22px}.hero h1 span{background:linear-gradient(90deg,#fff,var(--cyan),#6b9dff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:590px;color:var(--muted);font-size:1.12rem}.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}.trust{display:flex;flex-wrap:wrap;gap:17px;margin-top:28px;color:#c4d0e3;font-size:.86rem}.trust span:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:7px}
-.visual{min-height:390px;position:relative;border:1px solid rgba(115,170,255,.25);border-radius:28px;padding:26px;background:linear-gradient(145deg,rgba(25,44,75,.95),rgba(9,17,31,.96));box-shadow:var(--shadow);overflow:hidden}.visual:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(43,126,255,.32);filter:blur(60px);right:-50px;top:-65px;animation:pulse 5s ease-in-out infinite}.visual-top{position:relative;display:flex;justify-content:space-between;color:#c8d8f1;font-size:.78rem;letter-spacing:.1em}.status{color:#7ee7bd}.chip-art{position:relative;display:grid;place-items:center;margin:30px auto 22px;width:170px;height:170px;border-radius:36px;border:1px solid rgba(91,190,255,.55);background:linear-gradient(145deg,#173d72,#0a1730);box-shadow:0 0 50px rgba(50,142,255,.3),inset 0 0 35px rgba(73,216,255,.1);transform:rotate(-8deg);animation:float 5s ease-in-out infinite}.chip-art:before{content:"";position:absolute;inset:-13px;border:1px dashed rgba(73,216,255,.55);border-radius:43px}.chip-art strong{font-size:3.4rem;color:white;text-shadow:0 0 22px #49baff}.visual-caption{text-align:center;font-size:1.25rem;font-weight:850;position:relative}.visual-caption small{display:block;color:var(--muted);font-size:.82rem;font-weight:500;margin-top:4px}.mini-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:25px}.mini-grid div{padding:11px 5px;text-align:center;border-radius:11px;background:rgba(255,255,255,.055);border:1px solid var(--line);font-size:.78rem;color:#d6e3f8}
-section{padding:82px 0}.section-head{max-width:690px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.05em;margin:10px 0 13px}.section-head p,.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(150deg,rgba(20,34,58,.95),rgba(13,23,40,.95));border:1px solid var(--line);border-radius:var(--radius);padding:25px;transition:transform .28s,border-color .28s,box-shadow .28s}.card:hover{transform:translateY(-7px);border-color:rgba(73,216,255,.45);box-shadow:0 18px 45px rgba(0,0,0,.22)}.icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,rgba(57,132,255,.25),rgba(73,216,255,.1));border:1px solid rgba(73,216,255,.2);color:var(--cyan);font-size:1.45rem;margin-bottom:18px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:.94rem}.soft{background:linear-gradient(180deg,rgba(17,30,51,.5),rgba(8,13,24,0))}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}.about-panel{min-height:300px;border-radius:25px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 15%,rgba(73,216,255,.2),transparent 35%),linear-gradient(145deg,#142b4c,#0d1728);border:1px solid var(--line);box-shadow:var(--shadow)}.about-panel .big{font-size:5rem;font-weight:950;letter-spacing:-.1em;color:white}.about-panel .big span{color:var(--cyan)}.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;color:#dce6f5}.checks li:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:10px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.step-num{color:var(--cyan);font-size:.78rem;font-weight:900;letter-spacing:.13em}
-.pricing{background:linear-gradient(180deg,#0b1424,#0d192b)}.price-card{position:relative}.price-label{display:inline-block;color:var(--cyan);font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;font-weight:900}.price{font-size:1.65rem;font-weight:900;margin:12px 0 5px}.price-note{font-size:.83rem;color:var(--muted)}.price-card .btn{margin-top:20px}.price-info{margin-top:20px;padding:17px 20px;border:1px solid rgba(73,216,255,.2);background:rgba(40,110,190,.09);border-radius:14px;color:#d7e6fb;font-size:.9rem}
-.contact{background:#080e19;border-top:1px solid var(--line)}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:30px;border:1px solid var(--line);background:linear-gradient(130deg,#14243c,#101a2b);border-radius:20px}.contact-box p{color:var(--muted);margin:5px 0 0}.contact-box a.email{color:white;text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}.free{color:#8fe9ff!important;font-weight:800}footer{padding:25px 0;background:#050912;border-top:1px solid var(--line);color:#91a0b6;font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{margin-top:17px;color:#8593a8;font-size:.78rem}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.delay1{transition-delay:.1s}.delay2{transition-delay:.2s}@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-5deg)}}@keyframes pulse{0%,100%{opacity:.65;transform:scale(1)}50%{opacity:1;transform:scale(1.15)}}
-@media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr}.visual{min-height:350px}.cards,.steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.wrap{width:calc(100% - 30px)}.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px;background:#0c1627;border-bottom:1px solid var(--line);flex-direction:column;gap:17px}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:65px 0 60px}section{padding:60px 0}.cards,.steps{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}.visual{min-height:330px}.chip-art{width:140px;height:140px}}
+:root{
+  --bg:#080d18;--surface:#101a2b;--surface2:#14233b;--text:#f5f8ff;
+  --muted:#aab8ce;--blue:#4c8dff;--cyan:#55dcff;--line:rgba(166,194,235,.15);
+  --radius:22px;--shadow:0 24px 70px rgba(0,0,0,.28)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+header{position:sticky;top:0;z-index:50;background:rgba(8,13,24,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:1.28rem;font-weight:950;letter-spacing:-.055em;white-space:nowrap}
+.brand span{color:var(--cyan)}
+nav{display:flex;align-items:center;gap:21px;color:#c5d0e2;font-size:.9rem}
+nav a{transition:color .2s}
+nav a:hover,nav a.active{color:var(--cyan)}
+.menu{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;color:white;padding:7px 11px;font-size:1.2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:13px;background:linear-gradient(110deg,var(--blue),#2866df);color:white;font-weight:850;border:1px solid rgba(255,255,255,.13);box-shadow:0 9px 28px rgba(48,117,255,.24);transition:transform .22s,box-shadow .22s,border-color .22s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(48,117,255,.38)}
+.btn.secondary{background:rgba(255,255,255,.045);box-shadow:none;border:1px solid var(--line)}
+.hero{position:relative;overflow:hidden;padding:100px 0 92px;background:radial-gradient(ellipse at 78% 35%,rgba(38,112,255,.24),transparent 34%),radial-gradient(ellipse at 10% 5%,rgba(45,205,255,.10),transparent 30%),linear-gradient(135deg,#080d18,#0c1729 60%,#09111f)}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(73,216,255,.13);border-radius:50%;right:-170px;top:-190px;box-shadow:0 0 0 45px rgba(73,216,255,.025),0 0 0 95px rgba(73,216,255,.02);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:58px;align-items:center}
+.eyebrow{color:var(--cyan);font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,6vw,5.1rem);line-height:1.02;letter-spacing:-.065em;margin:16px 0 22px}
+h1 span{background:linear-gradient(90deg,#fff,var(--cyan),#80aaff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:600px;color:var(--muted);font-size:1.12rem}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.trust{display:flex;flex-wrap:wrap;gap:17px;margin-top:28px;color:#c4d0e3;font-size:.86rem}
+.trust span:before{content:"✓";color:var(--cyan);font-weight:950;margin-right:7px}
+.hero-card{min-height:390px;position:relative;border:1px solid rgba(115,170,255,.25);border-radius:28px;padding:26px;background:linear-gradient(145deg,rgba(25,44,75,.95),rgba(9,17,31,.96));box-shadow:var(--shadow);overflow:hidden}
+.hero-card:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(43,126,255,.32);filter:blur(60px);right:-50px;top:-65px;animation:pulse 5s ease-in-out infinite}
+.visual-top{position:relative;display:flex;justify-content:space-between;color:#c8d8f1;font-size:.76rem;letter-spacing:.1em}
+.status{color:#7ee7bd}
+.chip{position:relative;display:grid;place-items:center;margin:30px auto 22px;width:170px;height:170px;border-radius:36px;border:1px solid rgba(91,190,255,.55);background:linear-gradient(145deg,#173d72,#0a1730);box-shadow:0 0 50px rgba(50,142,255,.3),inset 0 0 35px rgba(73,216,255,.1);transform:rotate(-8deg);animation:float 5s ease-in-out infinite}
+.chip:before{content:"";position:absolute;inset:-13px;border:1px dashed rgba(73,216,255,.55);border-radius:43px}
+.chip strong{font-size:3.6rem;color:white;text-shadow:0 0 22px #49baff}
+.visual-caption{text-align:center;font-size:1.25rem;font-weight:900;position:relative}
+.visual-caption small{display:block;color:var(--muted);font-size:.83rem;font-weight:500;margin-top:4px}
+.mini-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:25px}
+.mini-grid div{padding:11px 5px;text-align:center;border-radius:11px;background:rgba(255,255,255,.055);border:1px solid var(--line);font-size:.77rem;color:#d6e3f8}
+section{padding:82px 0}
+.section-head{max-width:720px;margin-bottom:34px}
+.section-head h2,.about-copy h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.05em;margin:10px 0 13px}
+.section-head p,.muted{color:var(--muted)}
+.cards,.hardware-grid,.config-grid,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:linear-gradient(150deg,rgba(20,34,58,.96),rgba(13,23,40,.96));border:1px solid var(--line);border-radius:var(--radius);padding:25px;transition:transform .28s,border-color .28s,box-shadow .28s}
+.card:hover{transform:translateY(-6px);border-color:rgba(73,216,255,.42);box-shadow:0 18px 45px rgba(0,0,0,.22)}
+.icon{width:49px;height:49px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,rgba(57,132,255,.25),rgba(73,216,255,.1));border:1px solid rgba(73,216,255,.2);color:var(--cyan);font-size:1.4rem;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.soft{background:linear-gradient(180deg,rgba(17,30,51,.52),rgba(8,13,24,0))}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}
+.about-panel{min-height:300px;border-radius:25px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 15%,rgba(73,216,255,.2),transparent 35%),linear-gradient(145deg,#142b4c,#0d1728);border:1px solid var(--line);box-shadow:var(--shadow)}
+.about-panel .big{font-size:5rem;font-weight:950;letter-spacing:-.1em;color:white}
+.about-panel .big span{color:var(--cyan)}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;color:#dce6f5}
+.checks li:before{content:"✓";color:var(--cyan);font-weight:950;margin-right:10px}
+.step-num,.price-label{color:var(--cyan);font-size:.76rem;font-weight:950;letter-spacing:.13em;text-transform:uppercase}
+.pricing{background:linear-gradient(180deg,#0b1424,#0d192b)}
+.price{font-size:1.65rem;font-weight:950;margin:12px 0 5px}
+.price-card .btn{margin-top:20px}
+.price-info,.disclaimer{margin-top:20px;padding:17px 20px;border:1px solid rgba(73,216,255,.2);background:rgba(40,110,190,.09);border-radius:14px;color:#d7e6fb;font-size:.9rem}
+.tag{display:inline-block;padding:5px 9px;border-radius:99px;background:rgba(73,216,255,.1);border:1px solid rgba(73,216,255,.2);color:var(--cyan);font-size:.72rem;font-weight:850;margin:0 5px 8px 0}
+.config-card ul{padding-left:18px;color:#d3def0;margin:13px 0}
+.config-card li{margin:7px 0}
+.config-card .usage{color:var(--muted);font-size:.9rem}
+.faq-list{display:grid;gap:12px;max-width:900px}
+details{border:1px solid var(--line);border-radius:15px;background:linear-gradient(140deg,rgba(20,34,58,.9),rgba(13,23,40,.9));padding:0 19px}
+summary{cursor:pointer;list-style:none;padding:18px 34px 18px 0;font-weight:800;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:2px;top:13px;color:var(--cyan);font-size:1.5rem}
+details[open] summary:after{content:"−"}
+details p{margin:0;padding:0 0 18px;color:var(--muted)}
+.contact{background:#080e19;border-top:1px solid var(--line)}
+.contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:30px;border:1px solid var(--line);background:linear-gradient(130deg,#14243c,#101a2b);border-radius:22px}
+.contact-box p{color:var(--muted);margin:5px 0 0}
+.email{color:white;text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
+.free{color:#8fe9ff!important;font-weight:850}
+footer{padding:25px 0;background:#050912;border-top:1px solid var(--line);color:#91a0b6;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.notice{margin-top:17px;color:#8593a8;font-size:.78rem}
+.to-top{position:fixed;right:20px;bottom:20px;z-index:30;width:46px;height:46px;border:1px solid rgba(85,220,255,.35);border-radius:14px;background:#142642;color:var(--cyan);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:none}
+.delay1{transition-delay:.1s}.delay2{transition-delay:.2s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-5deg)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(1)}50%{opacity:1;transform:scale(1.15)}}
+@media(max-width:900px){nav{gap:13px;font-size:.82rem}.nav>.btn{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-card{max-width:620px;width:100%;margin:auto}.cards,.hardware-grid,.config-grid,.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 30px)}.nav{height:67px}nav{display:none;position:absolute;top:67px;left:0;right:0;padding:18px 22px;background:#0c1627;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+ nav.open{display:flex}nav a{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.95rem}.menu{display:block}
+ .hero{padding:65px 0 60px}section{padding:60px 0}.cards,.hardware-grid,.config-grid,.steps{grid-template-columns:1fr}
+ .contact-box{align-items:flex-start;flex-direction:column}.hero-card{min-height:330px}.chip{width:140px;height:140px}
+}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-/* Sections Hardware et configurations */
-.hardware-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.hardware-card .icon{font-size:1.3rem}.tag{display:inline-block;padding:5px 9px;border-radius:99px;background:rgba(73,216,255,.1);border:1px solid rgba(73,216,255,.2);color:var(--cyan);font-size:.72rem;font-weight:800;margin:0 5px 7px 0}config-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.config-card ul{padding-left:18px;color:#d3def0}.config-card li{margin:7px 0}.config-card .price{font-size:1.05rem;color:var(--cyan)}.disclaimer{font-size:.82rem;color:#aab7cc;margin-top:16px;padding:14px 16px;border-left:3px solid var(--cyan);background:rgba(73,216,255,.055)}
-@media(max-width:850px){.hardware-grid,.config-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hardware-grid,.config-grid{grid-template-columns:1fr}}
-
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#accueil">NEXTECH<span> PC</span></a><button class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#apropos">À propos</a><a href="#tarifs">Tarifs</a><a href="#hardware">Hardware</a><a href="#configurations">Configurations</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Nous contacter</a></div></header>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#accueil" aria-label="NexTech PC, accueil">NEXTECH<span> PC</span></a>
+  <button class="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav aria-label="Navigation principale">
+   <a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#hardware">Hardware</a><a href="#configurations">Configurations</a><a href="#tarifs">Tarifs</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="#contact">Nous contacter ↗</a>
+ </div>
+</header>
 <main>
-<section class="hero" id="accueil"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">Réparation PC · Montage · Remplacement de composants</div><h1>Votre ordinateur mérite un <span>nouveau départ.</span></h1><p class="lead">Un souci avec votre PC ou un projet de montage ? NEXTECH PC vous accompagne pour la réparation, le remplacement de pièces et l'assemblage de votre ordinateur.</p><div class="actions"><a class="btn" href="#services">Découvrir nos services ↗</a><a class="btn alt" href="#tarifs">Consulter les tarifs</a></div><div class="trust"><span>Conseils gratuits</span><span>Accompagnement clair</span><span>Compatibilité vérifiée</span></div></div><div class="visual reveal delay1"><div class="visual-top"><span>NEXTECH / SYSTEM</span><span class="status">● SYSTÈME ACTIF</span></div><div class="chip-art"><strong> N </strong></div><div class="visual-caption">Performance & fiabilité<small>Des solutions adaptées à votre ordinateur</small></div><div class="mini-grid"><div>Diagnostic</div><div>Composants</div><div>Montage PC</div></div></div></div></section>
-<section id="services"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Nos services</div><h2>Tout pour entretenir et faire évoluer votre PC.</h2><p>Découvrez les principales interventions proposées par NEXTECH PC.</p></div><div class="cards"><article class="card reveal"><div class="icon">⌕</div><h3>Réparation PC</h3><p>Recherche de panne et aide à la résolution des problèmes matériels de votre ordinateur.</p></article><article class="card reveal delay1"><div class="icon">▣</div><h3>Montage PC</h3><p>Assemblage d'un ordinateur fixe avec vérification de la compatibilité des composants.</p></article><article class="card reveal delay2"><div class="icon">↻</div><h3>Remplacement de pièces</h3><p>Remplacement de composants comme la RAM, le SSD, la carte graphique ou d'autres pièces.</p></article></div></div></section>
-<section class="soft" id="apropos"><div class="wrap about-grid"><div class="about-panel reveal"><div class="eyebrow">NEXTECH PC</div><div class="big">NEX<span>.</span></div><div style="font-weight:800;font-size:1.12rem">La technologie, expliquée simplement.</div></div><div class="reveal delay1"><div class="eyebrow">À propos</div><h2>Un accompagnement simple, étape par étape.</h2><p class="muted">NEXTECH PC est un projet consacré à la réparation d'ordinateurs, au montage de PC et au remplacement de composants. Chaque demande commence par comprendre votre besoin et vérifier les solutions possibles.</p><ul class="checks"><li>Réparation d'ordinateurs</li><li>Montage de PC</li><li>Remplacement de composants</li><li>Réponses aux questions gratuitement</li></ul></div></div></section>
-<section id="methode"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Notre méthode</div><h2>Une démarche claire en trois étapes.</h2><p>Vous savez ce qui est envisagé avant de commencer une intervention.</p></div><div class="steps"><article class="card reveal"><div class="step-num">ÉTAPE 01</div><h3>Comprendre</h3><p>Identifier votre besoin, le problème rencontré ou les pièces à installer.</p></article><article class="card reveal delay1"><div class="step-num">ÉTAPE 02</div><h3>Vérifier</h3><p>Contrôler la compatibilité des composants et définir l'intervention nécessaire.</p></article><article class="card reveal delay2"><div class="step-num">ÉTAPE 03</div><h3>Intervenir</h3><p>Effectuer la réparation, le remplacement de pièce ou le montage convenu.</p></article></div></div></section>
-<section class="pricing" id="tarifs"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Tarifs</div><h2>Des tarifs définis selon votre besoin.</h2><p>Chaque ordinateur et chaque intervention sont différents. Le prix est donc communiqué après avoir compris votre demande et évalué les pièces nécessaires.</p></div><div class="cards"><article class="card price-card reveal"><span class="price-label">Renseignements</span><h3>Questions & conseils</h3><div class="price">Gratuit</div><p>Pour poser vos questions et obtenir des premières informations sur votre projet informatique.</p><a class="btn alt" href="#contact">Poser une question</a></article><article class="card price-card reveal delay1"><span class="price-label">Sur demande</span><h3>Réparation PC</h3><div class="price">Sur devis</div><p>Le tarif dépend de la panne, du temps nécessaire et des éventuelles pièces à remplacer.</p><a class="btn alt" href="#contact">Demander un devis</a></article><article class="card price-card reveal delay2"><span class="price-label">Sur demande</span><h3>Montage & remplacement</h3><div class="price">Sur devis</div><p>Le tarif dépend du montage souhaité, des composants et de la complexité de l'intervention.</p><a class="btn alt" href="#contact">Demander un devis</a></article></div><div class="price-info reveal">Les prix des pièces éventuelles sont à préciser séparément. Aucun tarif fixe n'est affiché ici : contactez-nous pour discuter de votre besoin avant toute intervention.</div></div></section>
-<section class="soft" id="hardware"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Guide hardware</div><h2>Comprendre les composants de votre PC.</h2><p>Des fiches simples pour découvrir le rôle de chaque pièce et choisir du matériel adapté à votre utilisation.</p></div><div class="hardware-grid">
-<article class="card hardware-card reveal"><div class="icon">▦</div><span class="tag">Calcul</span><h3>Processeurs (CPU)</h3><p>Le processeur exécute les instructions et influence les performances générales du PC.</p></article>
-<article class="card hardware-card reveal delay1"><div class="icon">▣</div><span class="tag">Graphismes</span><h3>Cartes graphiques (GPU)</h3><p>La carte graphique gère l'affichage, les jeux vidéo, la création 3D et certaines tâches accélérées.</p></article>
-<article class="card hardware-card reveal delay2"><div class="icon">▤</div><span class="tag">Mémoire</span><h3>Mémoire RAM</h3><p>La RAM permet au PC de garder rapidement accessibles les données des applications en cours.</p></article>
-<article class="card hardware-card reveal"><div class="icon">▰</div><span class="tag">Stockage</span><h3>SSD et HDD</h3><p>Le SSD accélère le démarrage et le chargement. Le HDD permet de stocker de grandes quantités de données.</p></article>
-<article class="card hardware-card reveal delay1"><div class="icon">▧</div><span class="tag">Connexion</span><h3>Cartes mères</h3><p>La carte mère relie les composants. Il faut vérifier le socket, le format, la mémoire et les connecteurs.</p></article>
-<article class="card hardware-card reveal delay2"><div class="icon">❄</div><span class="tag">Température</span><h3>Refroidissement</h3><p>Ventirad et watercooling évacuent la chaleur pour aider le processeur à fonctionner correctement.</p></article>
-</div></div></section>
-<section class="pricing" id="configurations"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Configurations PC</div><h2>Des idées de configurations selon votre usage.</h2><p>Exemples indicatifs de composants à adapter selon les disponibilités, la compatibilité et le budget du moment.</p></div><div class="config-grid">
-<article class="card config-card reveal"><span class="price-label">Usage quotidien</span><h3>PC polyvalent</h3><ul><li>Processeur avec graphique intégré</li><li>16 Go de RAM</li><li>SSD NVMe 1 To</li><li>Alimentation de marque reconnue</li></ul><p class="muted">Pour les cours, la navigation et la bureautique.</p></article>
-<article class="card config-card reveal delay1"><span class="price-label">Jeux vidéo</span><h3>PC gaming équilibré</h3><ul><li>Processeur 6 cœurs récent</li><li>Carte graphique dédiée</li><li>16 à 32 Go de RAM</li><li>SSD NVMe 1 To</li></ul><p class="muted">Pour jouer en 1080p avec des réglages adaptés au jeu.</p></article>
-<article class="card config-card reveal delay2"><span class="price-label">Création & performance</span><h3>PC avancé</h3><ul><li>Processeur multicœur performant</li><li>Carte graphique haut de gamme</li><li>32 Go de RAM ou plus selon les logiciels</li><li>SSD NVMe rapide et grande capacité</li></ul><p class="muted">Pour le montage vidéo, la création et les usages exigeants.</p></article>
-</div><p class="disclaimer">NEXTECH PC propose des conseils, du montage, de la réparation et du remplacement de composants : ces configurations sont des exemples informatifs, pas des offres de vente. Demandez toujours une vérification de compatibilité avant l'achat.</p></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Contact</div><h2>Parlons de votre projet PC.</h2><p>Une question sur une réparation, un montage ou un remplacement de composant ? Écrivez-nous : les questions et conseils sont gratuits.</p></div><div class="contact-box reveal"><div><strong style="font-size:1.25rem">NEXTECH PC</strong><p>E-mail : <a class="email" href="mailto:nextech650@gmail.com">nextech650@gmail.com</a></p><p>Réparation PC · Montage · Remplacement de composants</p><p class="free">Questions et conseils : 100 % gratuits.</p></div><a class="btn" href="mailto:nextech650@gmail.com?subject=Demande%20de%20renseignement%20-%20NEXTECH%20PC">Nous écrire gratuitement ↗</a></div><p class="notice">L'adresse e-mail de contact est visible publiquement sur cette page.</p></div></section>
-</main><footer><div class="wrap"><span>© <span id="year"></span> NEXTECH PC</span><span>Réparation · Montage · Remplacement de composants</span></div></footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+<section class="hero" id="accueil">
+ <div class="wrap hero-grid">
+  <div class="reveal">
+   <div class="eyebrow">Réparation PC · Montage · Remplacement de composants</div>
+   <h1>Votre PC.<br>Notre <span>expertise.</span></h1>
+   <p class="lead">Un problème avec votre ordinateur ou un projet de montage ? NexTech PC vous accompagne avec des explications simples, des conseils gratuits et des solutions adaptées à votre besoin.</p>
+   <div class="actions"><a class="btn" href="#services">Découvrir nos services ↗</a><a class="btn secondary" href="#contact">Poser une question</a></div>
+   <div class="trust"><span>Conseils gratuits</span><span>Compatibilité vérifiée</span><span>Devis avant intervention</span></div>
+  </div>
+  <div class="hero-card reveal delay1">
+   <div class="visual-top"><span>NEXTECH / SYSTEM</span><span class="status">● DISPONIBLE</span></div>
+   <div class="chip"><strong>N</strong></div>
+   <div class="visual-caption">Performance & fiabilité<small>La technologie, expliquée simplement.</small></div>
+   <div class="mini-grid"><div>Réparation</div><div>Hardware</div><div>Montage PC</div></div>
+  </div>
+ </div>
+</section>
 
+<section id="services">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Ce que nous faisons</div><h2>Les bons services pour votre ordinateur.</h2><p>Une aide claire pour réparer, améliorer ou assembler votre PC.</p></div>
+  <div class="cards">
+   <article class="card reveal"><div class="icon">⌕</div><h3>Réparation PC</h3><p>Recherche de panne et accompagnement pour résoudre les problèmes matériels de votre ordinateur.</p></article>
+   <article class="card reveal delay1"><div class="icon">▣</div><h3>Montage PC</h3><p>Assemblage d'un ordinateur fixe avec vérification de la compatibilité des composants.</p></article>
+   <article class="card reveal delay2"><div class="icon">↻</div><h3>Remplacement de pièces</h3><p>Remplacement de composants : mémoire RAM, SSD, carte graphique ou autres pièces compatibles.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="hardware">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Guide hardware</div><h2>Comprendre les composants de votre PC.</h2><p>Les notions essentielles pour mieux connaître votre ordinateur et faire des choix adaptés.</p></div>
+  <div class="hardware-grid">
+   <article class="card reveal"><div class="icon">▦</div><span class="tag">Calcul</span><h3>Processeur (CPU)</h3><p>Il exécute les instructions et joue un rôle important dans les performances générales du PC.</p></article>
+   <article class="card reveal delay1"><div class="icon">▣</div><span class="tag">Graphismes</span><h3>Carte graphique (GPU)</h3><p>Elle gère l'affichage, les jeux vidéo, la création 3D et certaines tâches accélérées.</p></article>
+   <article class="card reveal delay2"><div class="icon">▤</div><span class="tag">Mémoire</span><h3>Mémoire RAM</h3><p>Elle garde à disposition les données utilisées rapidement par les applications ouvertes.</p></article>
+   <article class="card reveal"><div class="icon">▰</div><span class="tag">Stockage</span><h3>SSD et HDD</h3><p>Le SSD favorise des démarrages et chargements rapides. Le HDD sert au stockage de fichiers.</p></article>
+   <article class="card reveal delay1"><div class="icon">▧</div><span class="tag">Connexion</span><h3>Carte mère</h3><p>Elle relie les composants. Le socket, le format, la RAM et les connecteurs sont à vérifier.</p></article>
+   <article class="card reveal delay2"><div class="icon">❄</div><span class="tag">Température</span><h3>Refroidissement</h3><p>Ventirad et watercooling évacuent la chaleur pour aider les composants à fonctionner correctement.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="pricing" id="configurations">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Idées de configurations</div><h2>Un PC adapté à chaque utilisation.</h2><p>Quelques bases pour comprendre les composants à envisager. La configuration finale doit toujours être adaptée au budget et à la compatibilité.</p></div>
+  <div class="config-grid">
+   <article class="card config-card reveal"><span class="price-label">Usage quotidien</span><h3>PC polyvalent</h3><ul><li>Processeur avec graphique intégré</li><li>16 Go de RAM</li><li>SSD NVMe 1 To</li><li>Alimentation de qualité</li></ul><p class="usage">Pour les cours, la navigation et la bureautique.</p></article>
+   <article class="card config-card reveal delay1"><span class="price-label">Jeux vidéo</span><h3>PC gaming</h3><ul><li>Processeur 6 cœurs adapté</li><li>Carte graphique dédiée</li><li>16 à 32 Go de RAM</li><li>SSD NVMe 1 To</li></ul><p class="usage">Pour jouer en 1080p avec des réglages adaptés au jeu.</p></article>
+   <article class="card config-card reveal delay2"><span class="price-label">Création & performance</span><h3>PC avancé</h3><ul><li>Processeur multicœur performant</li><li>Carte graphique adaptée aux logiciels</li><li>32 Go de RAM ou plus selon les besoins</li><li>SSD NVMe rapide</li></ul><p class="usage">Pour le montage vidéo, la création et les usages exigeants.</p></article>
+  </div>
+  <p class="disclaimer">Ces configurations sont des exemples informatifs : NexTech PC propose des conseils, du montage, de la réparation et du remplacement de composants, pas la vente de matériel. Demandez une vérification de compatibilité avant tout achat.</p>
+ </div>
+</section>
+
+<section id="apropos">
+ <div class="wrap about-grid">
+  <div class="about-panel reveal"><div class="eyebrow">NEXTECH PC</div><div class="big">NEX<span>.</span></div><div style="font-weight:850;font-size:1.12rem">La technologie, expliquée simplement.</div></div>
+  <div class="about-copy reveal delay1"><div class="eyebrow">À propos</div><h2>Un accompagnement simple, étape par étape.</h2><p class="muted">NexTech PC est un projet consacré à la réparation d'ordinateurs, au montage de PC et au remplacement de composants. Chaque demande commence par comprendre votre besoin et vérifier les solutions possibles.</p><ul class="checks"><li>Réparation d'ordinateurs</li><li>Montage de PC</li><li>Remplacement de composants</li><li>Réponses aux questions gratuitement</li></ul></div>
+ </div>
+</section>
+
+<section class="soft" id="methode">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Comment ça se passe ?</div><h2>Une démarche claire en trois étapes.</h2><p>Vous savez ce qui est envisagé avant de commencer une intervention.</p></div>
+  <div class="steps">
+   <article class="card reveal"><div class="step-num">ÉTAPE 01</div><h3>Comprendre</h3><p>Présentez votre besoin, le problème rencontré ou les pièces que vous souhaitez installer.</p></article>
+   <article class="card reveal delay1"><div class="step-num">ÉTAPE 02</div><h3>Vérifier</h3><p>La compatibilité des composants et l'intervention nécessaire sont étudiées.</p></article>
+   <article class="card reveal delay2"><div class="step-num">ÉTAPE 03</div><h3>Définir la suite</h3><p>Les modalités et le tarif sont expliqués avant toute intervention.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="pricing" id="tarifs">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Tarifs</div><h2>Pas de mauvaise surprise.</h2><p>Le tarif dépend de votre demande, du temps nécessaire et des éventuelles pièces à remplacer. Contactez-nous pour en discuter avant toute intervention.</p></div>
+  <div class="cards">
+   <article class="card price-card reveal"><span class="price-label">Renseignements</span><h3>Questions & conseils</h3><div class="price">Gratuit</div><p>Posez vos questions et obtenez des premières informations sur votre projet informatique.</p><a class="btn secondary" href="#contact">Poser une question</a></article>
+   <article class="card price-card reveal delay1"><span class="price-label">Sur demande</span><h3>Réparation PC</h3><div class="price">Sur devis</div><p>Le tarif dépend du problème rencontré, du temps nécessaire et des pièces éventuelles.</p><a class="btn secondary" href="#contact">Demander un devis</a></article>
+   <article class="card price-card reveal delay2"><span class="price-label">Sur demande</span><h3>Montage & remplacement</h3><div class="price">Sur devis</div><p>Le tarif dépend du montage souhaité, des composants et de la complexité de l'intervention.</p><a class="btn secondary" href="#contact">Demander un devis</a></article>
+  </div>
+  <div class="price-info reveal">Les questions et conseils sont gratuits. Le prix des pièces éventuelles est précisé séparément. Aucun travail n'est engagé sans accord préalable.</div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">FAQ</div><h2>Les questions fréquentes.</h2><p>Quelques réponses rapides avant de nous contacter.</p></div>
+  <div class="faq-list reveal">
+   <details><summary>Les questions et les conseils sont-ils gratuits ?</summary><p>Oui. Vous pouvez nous écrire pour poser une question ou demander un premier conseil gratuitement.</p></details>
+   <details><summary>Est-ce que NexTech PC vend des composants ?</summary><p>Non. NexTech PC propose des services de réparation, de montage, de remplacement de composants et des conseils. Le matériel n'est pas vendu sur ce site.</p></details>
+   <details><summary>Puis-je demander le remplacement d'une seule pièce ?</summary><p>Oui. Vous pouvez demander des renseignements pour le remplacement d'un composant, sous réserve de vérifier sa compatibilité avec votre ordinateur.</p></details>
+   <details><summary>Comment obtenir un tarif ?</summary><p>Décrivez votre besoin par e-mail. Le tarif dépend de l'intervention et des éventuelles pièces nécessaires ; il sera discuté avant toute intervention.</p></details>
+   <details><summary>Comment savoir si un composant est compatible ?</summary><p>Il faut notamment vérifier la carte mère, le processeur, la mémoire, les dimensions du boîtier et l'alimentation selon le composant concerné. Vous pouvez nous demander conseil.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Contact</div><h2>Parlons de votre projet PC.</h2><p>Une question sur une réparation, un montage ou un remplacement de composant ? Écrivez-nous : les questions et conseils sont gratuits.</p></div>
+  <div class="contact-box reveal">
+   <div><strong style="font-size:1.25rem">NEXTECH PC</strong><p>E-mail : <a class="email" href="mailto:nextech650@gmail.com">nextech650@gmail.com</a></p><p>Réparation PC · Montage · Remplacement de composants</p><p class="free">Questions et conseils : 100 % gratuits.</p></div>
+   <a class="btn" href="mailto:nextech650@gmail.com?subject=Demande%20de%20renseignement%20-%20NexTech%20PC">Nous écrire gratuitement ↗</a>
+  </div>
+  <p class="notice">En envoyant un e-mail, vous partagez volontairement votre adresse et le contenu de votre message avec NexTech PC.</p>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> NEXTECH PC</span><span>Réparation · Montage · Remplacement de composants</span><a href="#accueil">Retour à l'accueil ↑</a></div></footer>
+<button class="to-top" type="button" aria-label="Retour en haut">↑</button>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('nav');
+menu.addEventListener('click', () => {
+  const opened = nav.classList.toggle('open');
+  menu.setAttribute('aria-expanded', String(opened));
+  menu.textContent = opened ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menu.setAttribute('aria-expanded', 'false');
+  menu.textContent = '☰';
+}));
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {threshold: 0.12});
+document.querySelectorAll('.reveal').forEach(item => revealObserver.observe(item));
+const topButton = document.querySelector('.to-top');
+window.addEventListener('scroll', () => topButton.classList.toggle('show', window.scrollY > 550), {passive:true});
+topButton.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+const sections = [...document.querySelectorAll('main section[id]')];
+const links = [...document.querySelectorAll('nav a')];
+const activeObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+    }
+  });
+}, {rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(section => activeObserver.observe(section));
 </script>
-</body></html>
+</body>
+</html>
