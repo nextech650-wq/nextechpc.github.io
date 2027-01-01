@@ -74,7 +74,7 @@ section{padding:82px 0}
 .price-card .btn{margin-top:20px}
 .price-info,.disclaimer{margin-top:20px;padding:17px 20px;border:1px solid rgba(73,216,255,.2);background:rgba(40,110,190,.09);border-radius:14px;color:#d7e6fb;font-size:.9rem}
 .tag{display:inline-block;padding:5px 9px;border-radius:99px;background:rgba(73,216,255,.1);border:1px solid rgba(73,216,255,.2);color:var(--cyan);font-size:.72rem;font-weight:850;margin:0 5px 8px 0}
-.config-card ul{padding-left:18px;color:#d3def0;margin:13px 0}
+.config-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.config-card ul{padding-left:18px;color:#d3def0;margin:13px 0}
 .config-card li{margin:7px 0}
 .config-card .usage{color:var(--muted);font-size:.9rem}
 .faq-list{display:grid;gap:12px;max-width:900px}
@@ -99,8 +99,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .delay1{transition-delay:.1s}.delay2{transition-delay:.2s}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-5deg)}}
 @keyframes pulse{0%,100%{opacity:.65;transform:scale(1)}50%{opacity:1;transform:scale(1.15)}}
-@media(max-width:900px){nav{gap:13px;font-size:.82rem}.nav>.btn{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-card{max-width:620px;width:100%;margin:auto}.cards,.hardware-grid,.config-grid,.steps{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:650px){
+@media(max-width:900px){.config-grid{grid-template-columns:repeat(2,minmax(0,1fr))}nav{gap:13px;font-size:.82rem}.nav>.btn{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-card{max-width:620px;width:100%;margin:auto}.cards,.hardware-grid,.config-grid,.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.config-grid{grid-template-columns:1fr}
  .wrap{width:calc(100% - 30px)}.nav{height:67px}nav{display:none;position:absolute;top:67px;left:0;right:0;padding:18px 22px;background:#0c1627;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
  nav.open{display:flex}nav a{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.95rem}.menu{display:block}
  .hero{padding:65px 0 60px}section{padding:60px 0}.cards,.hardware-grid,.config-grid,.steps{grid-template-columns:1fr}
@@ -168,11 +168,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  <div class="wrap">
   <div class="section-head reveal"><div class="eyebrow">Idées de configurations</div><h2>Un PC adapté à chaque utilisation.</h2><p>Quelques bases pour comprendre les composants à envisager. La configuration finale doit toujours être adaptée au budget et à la compatibilité.</p></div>
   <div class="config-grid">
-   <article class="card config-card reveal"><span class="price-label">Usage quotidien</span><h3>PC polyvalent</h3><ul><li>Processeur avec graphique intégré</li><li>16 Go de RAM</li><li>SSD NVMe 1 To</li><li>Alimentation de qualité</li></ul><p class="usage">Pour les cours, la navigation et la bureautique.</p></article>
-   <article class="card config-card reveal delay1"><span class="price-label">Jeux vidéo</span><h3>PC gaming</h3><ul><li>Processeur 6 cœurs adapté</li><li>Carte graphique dédiée</li><li>16 à 32 Go de RAM</li><li>SSD NVMe 1 To</li></ul><p class="usage">Pour jouer en 1080p avec des réglages adaptés au jeu.</p></article>
-   <article class="card config-card reveal delay2"><span class="price-label">Création & performance</span><h3>PC avancé</h3><ul><li>Processeur multicœur performant</li><li>Carte graphique adaptée aux logiciels</li><li>32 Go de RAM ou plus selon les besoins</li><li>SSD NVMe rapide</li></ul><p class="usage">Pour le montage vidéo, la création et les usages exigeants.</p></article>
+   <article class="card config-card reveal"><span class="price-label">Petit budget</span><h3>PC bureautique essentiel</h3><ul><li>Processeur avec partie graphique intégrée</li><li>16 Go de RAM</li><li>SSD NVMe 500 Go</li><li>Alimentation fiable adaptée</li></ul><p class="usage">Pour les cours, les documents, Internet et les tâches quotidiennes.</p></article>
+
+   <article class="card config-card reveal delay1"><span class="price-label">Polyvalent</span><h3>PC familial polyvalent</h3><ul><li>Processeur 6 cœurs avec graphique intégré ou carte graphique d'entrée de gamme</li><li>16 Go de RAM</li><li>SSD NVMe 1 To</li><li>Boîtier bien ventilé</li></ul><p class="usage">Pour plusieurs usages à la maison, le multitâche et les loisirs.</p></article>
+
+   <article class="card config-card reveal delay2"><span class="price-label">Gaming 1080p</span><h3>PC gaming accessible</h3><ul><li>Processeur 6 cœurs récent</li><li>Carte graphique dédiée d'entrée ou milieu de gamme</li><li>16 Go de RAM (32 Go conseillés selon les jeux)</li><li>SSD NVMe 1 To</li></ul><p class="usage">Pour jouer en Full HD avec des réglages adaptés aux jeux.</p></article>
+
+   <article class="card config-card reveal"><span class="price-label">Gaming équilibré</span><h3>PC gaming 1080p / 1440p</h3><ul><li>Processeur 6 à 8 cœurs performant</li><li>Carte graphique milieu de gamme</li><li>32 Go de RAM</li><li>SSD NVMe 1 To ou 2 To</li></ul><p class="usage">Pour viser une expérience fluide dans de nombreux jeux récents.</p></article>
+
+   <article class="card config-card reveal delay1"><span class="price-label">Gaming avancé</span><h3>PC gaming haute performance</h3><ul><li>Processeur gaming haut de gamme</li><li>Carte graphique performante</li><li>32 Go de RAM ou plus selon les besoins</li><li>SSD NVMe rapide de 2 To</li></ul><p class="usage">Pour les hautes fréquences d'images et les réglages graphiques élevés.</p></article>
+
+   <article class="card config-card reveal delay2"><span class="price-label">Streaming</span><h3>PC gaming & streaming</h3><ul><li>Processeur multicœur récent</li><li>Carte graphique avec encodeur vidéo adapté</li><li>32 Go de RAM</li><li>SSD NVMe 1 à 2 To</li></ul><p class="usage">Pour jouer, diffuser en direct et utiliser plusieurs applications en même temps.</p></article>
+
+   <article class="card config-card reveal"><span class="price-label">Création</span><h3>PC montage vidéo & création</h3><ul><li>Processeur multicœur performant</li><li>Carte graphique adaptée aux logiciels utilisés</li><li>32 Go de RAM, davantage si nécessaire</li><li>SSD NVMe rapide et stockage complémentaire</li></ul><p class="usage">Pour le montage vidéo, la retouche, la création et l'édition.</p></article>
+
+   <article class="card config-card reveal delay1"><span class="price-label">Travail intensif</span><h3>PC station de travail</h3><ul><li>Processeur haut de gamme multicœur</li><li>Carte graphique professionnelle ou puissante selon les logiciels</li><li>64 Go de RAM ou capacité adaptée au projet</li><li>Stockage rapide avec sauvegarde séparée</li></ul><p class="usage">Pour les projets lourds, le rendu, la 3D et les applications exigeantes.</p></article>
+
+   <article class="card config-card reveal delay2"><span class="price-label">Compact & discret</span><h3>PC compact silencieux</h3><ul><li>Processeur efficace à consommation maîtrisée</li><li>Graphique intégré ou carte compacte compatible</li><li>16 à 32 Go de RAM</li><li>SSD NVMe 1 To et refroidissement silencieux</li></ul><p class="usage">Pour un petit espace, un usage quotidien et un ordinateur discret.</p></article>
   </div>
-  <p class="disclaimer">Ces configurations sont des exemples informatifs : NexTech PC propose des conseils, du montage, de la réparation et du remplacement de composants, pas la vente de matériel. Demandez une vérification de compatibilité avant tout achat.</p>
+  <p class="disclaimer">Ces configurations sont des exemples de profils, pas des listes de pièces garanties compatibles. Les modèles exacts doivent être choisis selon le budget, les logiciels ou jeux utilisés et la disponibilité du matériel. NexTech PC propose des conseils, du montage, de la réparation et du remplacement de composants, pas la vente de matériel.</p>
  </div>
 </section>
 
